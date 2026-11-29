@@ -1,0 +1,6 @@
+{
+  "_comment": "One entry per month. Add the new month at the top; the factor is computed by the page from these inputs. brentUsdPerBarrel: World Bank Pink Sheet monthly average. usdPerEur: monthly average of ECB daily reference rates.",
+  "months": [
+    { "month": "2026-10", "brentUsdPerBarrel": 125.0, "usdPerEur": 1.1202 }
+  ]
+}

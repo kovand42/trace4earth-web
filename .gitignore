@@ -1,0 +1,71 @@
+# .gitignore for the trace4earth-web Angular project (IntelliJ IDEA / WebStorm)
+
+# ---------------------------------------------------------------- build output
+/dist
+/tmp
+/out-tsc
+/bazel-out
+
+# ---------------------------------------------------------------- Angular / Node
+/node_modules
+/.angular/cache
+.sass-cache/
+/connect.lock
+/coverage
+/libpeerconnection.log
+testem.log
+/typings
+__screenshots__/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+.npm/
+.eslintcache
+
+# package-lock.json IS committed (reproducible installs) – but generate it on your own
+# machine with `npm install`; do not reuse a lock file created on another operating system.
+
+# ---------------------------------------------------------------- IntelliJ IDEA / WebStorm
+# Keep shared project settings (run configurations, code style, dictionaries),
+# ignore everything that is personal or machine-specific.
+.idea/*
+!.idea/runConfigurations/
+!.idea/codeStyles/
+!.idea/dictionaries/
+!.idea/inspectionProfiles/
+*.iml
+*.ipr
+*.iws
+out/
+# HTTP client private environment
+http-client.private.env.json
+
+# ---------------------------------------------------------------- other editors
+.vscode/*
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+.history/
+.project
+.classpath
+.c9/
+*.launch
+.settings/
+*.sublime-workspace
+
+# ---------------------------------------------------------------- local secrets / environment
+.env
+.env.*
+!.env.example
+
+# ---------------------------------------------------------------- AI assistants (local settings)
+.claude/settings.local.json
+
+# ---------------------------------------------------------------- OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+*.swp
+*~
