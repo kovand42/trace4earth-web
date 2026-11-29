@@ -41,7 +41,7 @@ New files that **are** included:
 ### Immediately (small effort, big effect)
 | Review recommendation | Implementation |
 |---|---|
-| Make clear it is a proposal / framework, not an app | Badge “Early-stage proposal · not an app” and lead text on the first screen; “Where we are now” band directly below (`pages/home`). |
+ |
 | Put the About page’s first sentence on top of Home, above the video | It is the H1 of Home; the video sits beside it (below it on mobile). |
 | Short line about the early stage and what one can do now | “Where we are now” band + audience cards with concrete next steps. |
 | Browser tab title of About should be “Trace4Earth - About” | Every route has its own title (`app.routes.ts`). |

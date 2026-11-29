@@ -10,9 +10,17 @@ import { TPipe } from './core/t.pipe';
     <a class="skip" href="#main">{{ 'nav.skip' | t }}</a>
     <header class="site-header">
       <div class="wrap bar">
-        <a routerLink="/home" class="logo" aria-label="Trace4Earth – home">Trace4Earth</a>
+        <a routerLink="/home" class="logo" aria-label="Trace4Earth – home"
+          ><span class="logo-mark" role="img" aria-label="Trace4Earth"></span
+        ></a>
         <span class="draft mono">{{ 'nav.draft' | t }}</span>
-        <button class="burger" type="button" (click)="open.set(!open())" [attr.aria-expanded]="open()" aria-controls="mainnav">
+        <button
+          class="burger"
+          type="button"
+          (click)="open.set(!open())"
+          [attr.aria-expanded]="open()"
+          aria-controls="mainnav"
+        >
           {{ 'nav.menu' | t }}
         </button>
         <nav id="mainnav" [class.open]="open()" (click)="open.set(false)">
@@ -23,16 +31,29 @@ import { TPipe } from './core/t.pipe';
         </nav>
         <div class="tools">
           <div class="lang" role="group" aria-label="Language / Nyelv">
-            <button type="button" [class.on]="!lang.isHu()" [attr.aria-pressed]="!lang.isHu()" (click)="lang.set('en')">EN</button>
-            <button type="button" [class.on]="lang.isHu()" [attr.aria-pressed]="lang.isHu()" (click)="lang.set('hu')">HU</button>
+            <button
+              type="button"
+              [class.on]="!lang.isHu()"
+              [attr.aria-pressed]="!lang.isHu()"
+              (click)="lang.set('en')"
+            >
+              EN
+            </button>
+            <button
+              type="button"
+              [class.on]="lang.isHu()"
+              [attr.aria-pressed]="lang.isHu()"
+              (click)="lang.set('hu')"
+            >
+              HU
+            </button>
           </div>
           <a class="xbtn solid sm" routerLink="/home" fragment="work">{{ 'nav.cta' | t }}</a>
         </div>
       </div>
     </header>
 
-    <main id="main"><router-outlet /></main>
-
+    <main id="main"><router-outlet></router-outlet></main>
     <footer id="contact" class="site-footer">
       <div class="wrap foot-cta">
         <div>
@@ -44,7 +65,9 @@ import { TPipe } from './core/t.pipe';
       <div class="wrap foot">
         <span>© Trace4Earth · {{ 'footer.tagline' | t }}</span>
         <nav aria-label="Legal">
-          <a href="https://www.linkedin.com/company/trace4earth" target="_blank" rel="noopener">LinkedIn</a>
+          <a href="https://www.linkedin.com/company/trace4earth" target="_blank" rel="noopener"
+            >LinkedIn</a
+          >
           <a routerLink="/privacy">{{ 'footer.privacy' | t }}</a>
           <a routerLink="/terms">{{ 'footer.terms' | t }}</a>
           <a routerLink="/impressum">{{ 'footer.impressum' | t }}</a>
@@ -58,6 +81,8 @@ export class App {
   protected readonly open = signal(false);
 
   constructor() {
-    inject(Router).events.subscribe((e) => { if (e instanceof NavigationEnd) this.open.set(false); });
+    inject(Router).events.subscribe((e) => {
+      if (e instanceof NavigationEnd) this.open.set(false);
+    });
   }
 }

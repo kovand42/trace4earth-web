@@ -1,16 +1,26 @@
 /** Magyar szövegek a keretrendszerhez, a Főoldalhoz és a Rólunk oldalhoz. Hiányzó kulcsnál az angol jelenik meg. */
 export const HU = {
   nav: {
-    method: 'Módszertan', example: 'Példa', research: 'Kutatás', team: 'Csapat',
-    cta: 'Véleményezd a módszert', draft: 'Tervezet · véleményezésre nyitott',
-    about: 'Rólunk', insights: 'Elemzések', contact: 'Kapcsolat', menu: 'Menü',
-    skip: 'Ugrás a tartalomra', linkedin: 'A Trace4Earth a LinkedInen',
+    method: 'Módszertan',
+    example: 'Példa',
+    research: 'Kutatás',
+    team: 'Csapat',
+    cta: 'Véleményezd a módszert',
+    draft: 'Tervezet · véleményezésre nyitott',
+    about: 'Rólunk',
+    insights: 'Elemzések',
+    contact: 'Kapcsolat',
+    menu: 'Menü',
+    skip: 'Ugrás a tartalomra',
+    linkedin: 'A Trace4Earth a LinkedInen',
   },
   footer: {
-    title: 'Vitasd meg a módszert. Alakítsd a szabványt.',
+    title: 'Vitatod a módszert? Alakítsd a szabványt!',
     text: 'Véleményezők, pilotpartnerek és szakpolitikai csapatok: írjatok nekünk.',
     tagline: 'Korai fázisú javaslat a számlaalapú CO₂-elszámolásra.',
-    privacy: 'Adatvédelem', terms: 'Felhasználási feltételek', impressum: 'Impresszum',
+    privacy: 'Adatvédelem',
+    terms: 'Felhasználási feltételek',
+    impressum: 'Impresszum',
   },
   common: {
     englishOnly: 'Ez az elemzés jelenleg csak angolul érhető el.',
@@ -20,23 +30,28 @@ export const HU = {
   home: {
     hero: {
       kicker: 'Fogyasztási oldali CO₂-elszámolás · javaslattervezet',
-      title: 'CO₂, amely a számlával együtt halad.',
+      title: 'CO₂, amely a számlával együtt halad',
       lead: 'Auditálható allokációs keretrendszer, amely az ellátási lánc kibocsátását a kitermeléstől a végső blokkig viszi – azokra a számlázási és könyvelési rendszerekre építve, amelyeket minden cég már ma is használ.',
       ctaMethod: 'A módszertan',
       ctaReviewer: 'Legyél szakértő véleményező',
-      note: 'Ez még nem alkalmazás. A szabályokat számviteli, szakpolitikai és energiarendszer-szakértőkkel validáljuk, mielőtt bármilyen pilot indulna.',
+      note: 'Minden cégre érvényes, közös elszámolási szabálynak terveztük, amelyet EU-s szabályozás vezetne be. Mielőtt pilotot indítanánk, könyvelési, szakpolitikai és energiarendszer-szakértőkkel ellenőrizzük.',
     },
     invoice: {
       label: 'Szemléltető számla CO₂e oszloppal',
       head: 'Számla · szemléltető',
       no: 'Sz. 0001',
-      colItem: 'Tétel', colPrice: 'Ár', colCo2: 'CO₂e',
+      colItem: 'Tétel',
+      colPrice: 'Ár',
+      colCo2: 'CO₂e',
       lines: [
         { name: 'Telefontok (PC)', price: '14,90 €', co2: '2,60 kg' },
         { name: 'Szállítás', price: '4,90 €', co2: '0,40 kg' },
       ],
-      total: 'Összesen', totalPrice: '19,80 €', totalCo2: '3,00 kg',
-      caption: 'Soronként egyetlen CO₂e-érték: a beszállítói számlákon kapott mennyiség plusz az eladó saját növekménye. A vevőnek soha nem kell a bányáig visszakövetnie. Szemléltető értékek.',
+      total: 'Összesen',
+      totalPrice: '19,80 €',
+      totalCo2: '3,00 kg',
+      caption:
+        'Soronként egyetlen CO₂e-érték: a beszállítói számlákon kapott mennyiség plusz az eladó saját növekménye. A vevőnek soha nem kell a bányáig visszakövetnie. Szemléltető értékek.',
     },
     facts: {
       label: 'A projekt állása',
@@ -49,35 +64,83 @@ export const HU = {
     },
     method: {
       kicker: 'A módszertan röviden',
-      title: 'A szabályok, egyszerűen.',
-      intro: 'Az alábbi döntések mindegyike vitatható. Ha karbonelszámolással, életciklus-elemzéssel (LCA), könyvvizsgálattal vagy EU-s szakpolitikával foglalkozol, tudni szeretnénk, hol nem áll meg.',
+      title: 'A szabályok, egyszerűen',
+      intro:
+        'Az alábbi döntések mindegyike vitatható. Ha karbonelszámolással, életciklus-elemzéssel (LCA), könyvvizsgálattal vagy EU-s szakpolitikával foglalkozol, tudni szeretnénk, hol nem áll meg.',
       rules: [
-        { k: 'Rendszerhatár', v: 'A fosszilis szenet az első tranzakciónál könyveljük: a kitermelt szén, kőolaj és földgáz elméleti maximális CO₂-potenciálját, valamint a közvetlen technológiai kibocsátásokat (pl. fáklyázás, kémiai reakciók).' },
-        { k: 'Allokáció', v: 'Minden szereplő csak a saját növekményét adja hozzá – közvetlen kibocsátását, valamint a számlán kapott energia, eszközök és szállítás rá eső részét –, és egyetlen frissített összeget ad tovább.' },
-        { k: 'Vállalati egyenleg', v: 'Mindig nullára fut ki. Minden kapott vagy okozott CO₂ továbbadódik a termékekkel és szolgáltatásokkal; lábnyoma csak a magánfogyasztásnak van.' },
-        { k: 'Kizárások', v: 'A természetes emberi létezés kibocsátásai (légzés, testhő). Magát az emberi munkát nem számoljuk CO₂-forrásként.' },
-        { k: 'Ellenőrizhetőség', v: 'Az audit-nyomvonal a pénzügyi könyvelést követi: minden szám egy számlára vagy bejelentett közvetlen forrásra vezethető vissza.' },
-        { k: 'Hiányzó adat', v: 'Ha egy számlán nincs CO₂e-érték – például EU-n kívüli beszállítótól, vagy olyantól, amely nem alkalmazza a szabványt –, a nettó számlaösszeget egy havonta közzétett helyettesítő tényezővel szorozzuk: ez annak a kőolajnak a széntartalmából adódó CO₂, amelyet egy euróért venni lehet. A tényező szándékosan óvatos (a legtöbb valós lábnyomnál magasabb), így megéri a tényleges értéket feltüntetni.', link: '/co2-substitution-factor', linkText: 'Hogyan számoljuk a tényezőt (angolul) →' },
-        { k: 'Viszony a meglévő szabványokhoz', v: 'Kiegészíti, nem helyettesíti őket. A számlán szereplő értékek elsődleges, beszállító-specifikus adatot adnának a GHG Protocol Scope 3 (1. kategória) és a CSRD / ESRS E1 jelentésekhez; az ISO 14067 és a PEF továbbra is a részletes termékvizsgálatok és címkézés eszköze.', link: '/existing-methods', linkText: 'Részletes összevetés (angolul) →' },
+        {
+          k: 'Rendszerhatár',
+          v: 'A fosszilis szenet az első tranzakciónál könyveljük: a kitermelt szén, kőolaj és földgáz elméleti maximális CO₂-potenciálját, valamint a közvetlen technológiai kibocsátásokat (pl. fáklyázás, kémiai reakciók).',
+        },
+        {
+          k: 'Allokáció',
+          v: 'Minden szereplő csak a saját növekményét adja hozzá – közvetlen kibocsátását, valamint a számlán kapott energia, eszközök és szállítás rá eső részét –, és egyetlen frissített összeget ad tovább.',
+        },
+        {
+          k: 'Vállalati egyenleg',
+          v: 'Mindig nullára fut ki. Minden kapott vagy okozott CO₂ továbbadódik a termékekkel és szolgáltatásokkal; lábnyoma csak a magánfogyasztásnak van.',
+        },
+        {
+          k: 'Kizárások',
+          v: 'A természetes emberi létezés kibocsátásai (légzés, testhő). Magát az emberi munkát nem számoljuk CO₂-forrásként.',
+        },
+        {
+          k: 'Ellenőrizhetőség',
+          v: 'Az audit-nyomvonal a pénzügyi könyvelést követi: minden szám egy számlára vagy bejelentett közvetlen forrásra vezethető vissza.',
+        },
+        {
+          k: 'Hiányzó adat',
+          v: 'Ha egy számlán nincs CO₂e-érték – például EU-n kívüli beszállítótól, vagy olyantól, amely nem alkalmazza a szabványt –, a nettó számlaösszeget egy havonta közzétett helyettesítő tényezővel szorozzuk: ez annak a kőolajnak a széntartalmából adódó CO₂, amelyet egy euróért venni lehet. A tényező szándékosan óvatos (a legtöbb valós lábnyomnál magasabb), így megéri a tényleges értéket feltüntetni.',
+          link: '/co2-substitution-factor',
+          linkText: 'Hogyan számoljuk a tényezőt (angolul) →',
+        },
+        {
+          k: 'Viszony a meglévő szabványokhoz',
+          v: 'Kiegészíti, nem helyettesíti őket. A számlán szereplő értékek elsődleges, beszállító-specifikus adatot adnának a GHG Protocol Scope 3 (1. kategória) és a CSRD / ESRS E1 jelentésekhez; az ISO 14067 és a PEF továbbra is a részletes termékvizsgálatok és címkézés eszköze.',
+          link: '/existing-methods',
+          linkText: 'Részletes összevetés (angolul) →',
+        },
       ],
     },
     limits: {
       title: 'Ismert korlátok',
       // A {helyőrzőket} a pages/home/limits.ts tölti ki, ugyanazzal a kóddal, mint a hivatkozott cikkek.
       items: [
-        { text: 'Az első modell a légköri CO₂ évről évre történő változását adja vissza; a modell és a mérés hányadosa átlagosan {mean} (tartomány: {min}–{max}, {modelFrom}–{modelTo}). A földhasználat és a hagyományos biomassza még nincs benne.', link: '/models', linkText: 'Modell és adatok (angolul) →' },
-        { text: 'A globális magánfogyasztás és a CO₂-kibocsátás korrelációja r = {rLevel} ({cedFrom}–{cedTo}), de mindkét idősor növekvő trendű. Az éves változások – amelyekből a közös trend kiesik – szintén korrelálnak: r = {rDiff}. Ez alátámasztja, de nem bizonyítja az ok-okozati kapcsolatot.', link: '/ced-analysis', linkText: 'Elemzés (angolul) →' },
-        { text: 'A fogyasztást USD-ben mérjük (Világbank, magánfogyasztás), nem fizikai anyagáramokban.' },
+        {
+          text: 'Az első modell a légköri CO₂ évről évre történő változását adja vissza; a modell és a mérés hányadosa átlagosan {mean} (tartomány: {min}–{max}, {modelFrom}–{modelTo}). A földhasználat és a hagyományos biomassza még nincs benne.',
+          link: '/models',
+          linkText: 'Modell és adatok (angolul) →',
+        },
+        {
+          text: 'A globális magánfogyasztás és a CO₂-kibocsátás korrelációja r = {rLevel} ({cedFrom}–{cedTo}), de mindkét idősor növekvő trendű. Az éves változások – amelyekből a közös trend kiesik – szintén korrelálnak: r = {rDiff}. Ez alátámasztja, de nem bizonyítja az ok-okozati kapcsolatot.',
+          link: '/ced-analysis',
+          linkText: 'Elemzés (angolul) →',
+        },
+        {
+          text: 'A fogyasztást USD-ben mérjük (Világbank, magánfogyasztás), nem fizikai anyagáramokban.',
+        },
       ],
     },
     example: {
       kicker: 'Kidolgozott példa · műanyag telefontok',
-      title: 'Öt szereplő, a végén egyetlen szám.',
+      title: 'Öt szereplő, a végén egyetlen szám',
       steps: [
-        { title: 'Kitermelés', text: 'Kőolaj vagy földgáz: a széntartalmat és a fáklyázást itt könyveljük.' },
-        { title: 'Szállítás', text: 'A csővezeték, vasút vagy hajó hozzáadja az üzemanyag és az eszközök részét.' },
-        { title: 'Feldolgozás', text: 'A finomítás és a fröccsöntés energia- és technológiai kibocsátást ad hozzá.' },
-        { title: 'Kereskedelem', text: 'Az elosztás és a bolt működése hozzáadja a saját növekményét.' },
+        {
+          title: 'Kitermelés',
+          text: 'Kőolaj vagy földgáz: a széntartalmat és a fáklyázást itt könyveljük.',
+        },
+        {
+          title: 'Szállítás',
+          text: 'A csővezeték, vasút vagy hajó hozzáadja az üzemanyag és az eszközök részét.',
+        },
+        {
+          title: 'Feldolgozás',
+          text: 'A finomítás és a fröccsöntés energia- és technológiai kibocsátást ad hozzá.',
+        },
+        {
+          title: 'Kereskedelem',
+          text: 'Az elosztás és a bolt működése hozzáadja a saját növekményét.',
+        },
         { title: 'Vásárló', text: 'Egyetlen CO₂e-összeget lát a blokkon, az ár mellett.' },
       ],
       more: 'A teljes folyamatábra lépésenként (angolul) →',
@@ -107,18 +170,33 @@ export const HU = {
     },
     research: {
       kicker: 'Kutatás',
-      title: 'Olvasd el a bizonyítékokat.',
+      title: 'Nézd meg, mire alapozunk',
       minRead: 'perc olvasás',
       all: 'Minden elemzés →',
       items: [
-        { route: '/solution-high-level', kind: 'Módszer', title: 'A megoldás áttekintése', text: 'Hogyan könyveljük a CO₂-t a kitermelésnél, és hogyan halad tovább a számlákon, lépésről lépésre.' },
-        { route: '/models', kind: 'Modell', title: 'A módszereink mögötti modellek', text: 'Fosszilis kitermelés kontra a légköri CO₂ változása, az óceáni és szárazföldi elnyeléssel.' },
-        { route: '/ced-analysis', kind: 'Elemzés', title: 'Fogyasztás–kibocsátás eltérés (CED)', text: 'Mely országok fogyasztanak többet, mint amennyit kibocsátanak (1970–2023), és mit jelent ez a kibocsátásáthelyeződés szempontjából.' },
+        {
+          route: '/solution-high-level',
+          kind: 'Módszer',
+          title: 'A megoldás áttekintése',
+          text: 'Hogyan könyveljük a CO₂-t a kitermelésnél, és hogyan halad tovább a számlákon, lépésről lépésre.',
+        },
+        {
+          route: '/models',
+          kind: 'Modell',
+          title: 'A módszereink mögötti modellek',
+          text: 'Fosszilis kitermelés kontra a légköri CO₂ változása, az óceáni és szárazföldi elnyeléssel.',
+        },
+        {
+          route: '/ced-analysis',
+          kind: 'Elemzés',
+          title: 'Fogyasztás–kibocsátás eltérés (CED)',
+          text: 'Mely országok fogyasztanak többet, mint amennyit kibocsátanak (1970–2023), és mit jelent ez a kibocsátásáthelyeződés szempontjából.',
+        },
       ],
     },
     team: {
       kicker: 'Csapat',
-      title: 'Számviteli, adat- és mérnöki háttér.',
+      title: 'Számviteli, adat- és mérnöki háttér',
       more: 'Bővebben rólunk →',
       members: [
         { name: 'Mezey Eörs', role: 'Ügyvezető és projektvezető' },
@@ -133,7 +211,8 @@ export const HU = {
     title: 'A Trace4Earth-ről',
     lead: 'Láthatóvá tesszük a klímahatást az egyén szintjén – úgy, hogy a termékek és szolgáltatások lábnyoma rákerül a számlákra és a blokkokra.',
     sub: 'A Trace4Earth olyan auditálható elszámolási keretrendszert épít, amely a fogyasztást a beszállítói lánc valós kibocsátásához köti, így az emberek összehasonlíthatják a választásaikat, a szervezetek pedig ott léphetnek, ahol számít.',
-    stage: 'Állapot: korai fázisú javaslat. Pilotpartnereket, szakértő véleményezőket és szakpolitikai párbeszédet keresünk.',
+    stage:
+      'Állapot: korai fázisú javaslat. Pilotpartnereket, szakértő véleményezőket és szakpolitikai párbeszédet keresünk.',
     video: {
       title: 'Az ötletünk egy percben',
       label: 'A Trace4Earth bemutatkozó videója',
@@ -145,27 +224,74 @@ export const HU = {
       p2: 'Ezen változtatunk: a lábnyomot ott tesszük láthatóvá, ahol a döntés születik – a számlán és a blokkon, ahogy ma a pénzügyi költség is látszik.',
     },
     get: [
-      { tag: 'Magánszemélyeknek', title: 'Mit kapnak az emberek?', points: ['Összehasonlítható termékek és szolgáltatások', 'Valós beszállítói lánc kibocsátására épülő lábnyom', 'Alap a jobb döntésekhez – szakértelem nélkül'] },
-      { tag: 'Cégeknek', title: 'Mit kapnak a cégek?', points: ['A kritikus pontok azonosítása, beszállítók összevetése', 'Cselekvésre alkalmasabb, auditálható Scope 3 munka'] },
-      { tag: 'Döntéshozóknak', title: 'Mit kapnak a döntéshozók?', points: ['Egységes fogyasztási oldali jelzések a kibocsátási oldali szabályozás mellé', 'Következetes értékelés a tagállamok között'] },
+      {
+        tag: 'Magánszemélyeknek',
+        title: 'Mit kapnak az emberek?',
+        points: [
+          'Összehasonlítható termékek és szolgáltatások',
+          'Valós beszállítói lánc kibocsátására épülő lábnyom',
+          'Alap a jobb döntésekhez – szakértelem nélkül',
+        ],
+      },
+      {
+        tag: 'Cégeknek',
+        title: 'Mit kapnak a cégek?',
+        points: [
+          'A kritikus pontok azonosítása, beszállítók összevetése',
+          'Cselekvésre alkalmasabb, auditálható Scope 3 munka',
+        ],
+      },
+      {
+        tag: 'Döntéshozóknak',
+        title: 'Mit kapnak a döntéshozók?',
+        points: [
+          'Egységes fogyasztási oldali jelzések a kibocsátási oldali szabályozás mellé',
+          'Következetes értékelés a tagállamok között',
+        ],
+      },
     ],
-    vision: { title: 'Jövőkép', text: 'Olyan világ, ahol mindennek, amit megveszünk és használunk, a teljes beszállítói láncon át mért valódi klímahatása látható, megbízható, és egészen az egyénig lebontott – így az üvegházhatású gázokért viselt felelősség minden döntés része lesz.' },
-    mission: { title: 'Küldetés', text: 'Egységes, skálázható és auditálható adminisztratív keretrendszer létrehozása, amely – a CO₂-vel kezdve – a termékek és szolgáltatások teljes beszállítói láncán végigköveti az üvegházhatású gázok kibocsátását, és az eredményt közvetlenül a számlákra és blokkokra írja, ahogy ma a pénzügyi költséget.' },
+    vision: {
+      title: 'Jövőkép',
+      text: 'Olyan világ, ahol mindennek, amit megveszünk és használunk, a teljes beszállítói láncon át mért valódi klímahatása látható, megbízható, és egészen az egyénig lebontott – így az üvegházhatású gázokért viselt felelősség minden döntés része lesz.',
+    },
+    mission: {
+      title: 'Küldetés',
+      text: 'Egységes, skálázható és auditálható adminisztratív keretrendszer létrehozása, amely – a CO₂-vel kezdve – a termékek és szolgáltatások teljes beszállítói láncán végigköveti az üvegházhatású gázok kibocsátását, és az eredményt közvetlenül a számlákra és blokkokra írja, ahogy ma a pénzügyi költséget.',
+    },
     framework: {
       eyebrow: 'A keretrendszer áttekintése',
       title: 'A beszállítói lánctól a blokkig',
-      deliverable: 'Eredmény: egységes allokációs szabályok + audit nyomvonal + számlára és blokkra kész CO₂e-formátum.',
+      deliverable:
+        'Eredmény: egységes allokációs szabályok + audit nyomvonal + számlára és blokkra kész CO₂e-formátum.',
       todayTitle: 'Ma',
       today: [
-        { title: 'Jelentések, nem tranzakciók', text: 'A lábnyom jelentésekben és dashboardokon él – nem ott, ahol a vásárlás történik.' },
-        { title: 'Eltérő módszerek', text: 'A határok és feltevések különböznek, így az eredmények nem összevethetők.' },
-        { title: 'Nehezen ellenőrizhető', text: 'Az állításokat nehéz visszakövetni a beszállítókon és folyamatokon át.' },
+        {
+          title: 'Jelentések, nem tranzakciók',
+          text: 'A lábnyom jelentésekben és dashboardokon él – nem ott, ahol a vásárlás történik.',
+        },
+        {
+          title: 'Eltérő módszerek',
+          text: 'A határok és feltevések különböznek, így az eredmények nem összevethetők.',
+        },
+        {
+          title: 'Nehezen ellenőrizhető',
+          text: 'Az állításokat nehéz visszakövetni a beszállítókon és folyamatokon át.',
+        },
       ],
       withTitle: 'A Trace4Earth-tel',
       with: [
-        { title: 'Egységes szabályok', text: 'Azonos határok és allokációs logika minden termékre és szolgáltatásra.' },
-        { title: 'Auditálható', text: 'Visszakövethető adatfolyam és ellenőrzések – ellenőrzésre, nem marketingre építve.' },
-        { title: 'CO₂e a számlán és a blokkon', text: 'A lábnyom a pénzügyi költség mellett jelenik meg – a döntés pillanatában.' },
+        {
+          title: 'Egységes szabályok',
+          text: 'Azonos határok és allokációs logika minden termékre és szolgáltatásra.',
+        },
+        {
+          title: 'Auditálható',
+          text: 'Visszakövethető adatfolyam és ellenőrzések – ellenőrzésre, nem marketingre építve.',
+        },
+        {
+          title: 'CO₂e a számlán és a blokkon',
+          text: 'A lábnyom a pénzügyi költség mellett jelenik meg – a döntés pillanatában.',
+        },
       ],
     },
     who: {
@@ -175,28 +301,67 @@ export const HU = {
     },
     valuesTitle: 'Értékeink',
     values: [
-      { title: 'Igazság a kényelem helyett', text: 'Úgy írjuk le a klíma valóságát, ahogy van – akkor is, ha a számok kényelmetlenek.' },
-      { title: 'Méltányosság', text: 'A klímafelelősséget méltányosan kell megosztani mindenki között, aki terméket vagy szolgáltatást előállít vagy használ.' },
-      { title: 'Felelősség', text: 'Hosszú távú felelősség az emberekért és a bolygóért. A fogyasztók változtathatnak, a termelők optimalizálhatnak.' },
-      { title: 'Adatvezérelt működés', text: 'Megbízható adatok és információk alapján döntünk és cselekszünk.' },
-      { title: 'Függetlenség', text: 'Megőrizzük semlegességünket, hogy a keretrendszer ne hajolhasson egyéni érdekek vagy zöldre festés felé.' },
+      {
+        title: 'Igazság a kényelem helyett',
+        text: 'Úgy írjuk le a klíma valóságát, ahogy van – akkor is, ha a számok kényelmetlenek.',
+      },
+      {
+        title: 'Méltányosság',
+        text: 'A klímafelelősséget méltányosan kell megosztani mindenki között, aki terméket vagy szolgáltatást előállít vagy használ.',
+      },
+      {
+        title: 'Felelősség',
+        text: 'Hosszú távú felelősség az emberekért és a bolygóért. A fogyasztók változtathatnak, a termelők optimalizálhatnak.',
+      },
+      {
+        title: 'Adatvezérelt működés',
+        text: 'Megbízható adatok és információk alapján döntünk és cselekszünk.',
+      },
+      {
+        title: 'Függetlenség',
+        text: 'Megőrizzük semlegességünket, hogy a keretrendszer ne hajolhasson egyéni érdekek vagy zöldre festés felé.',
+      },
     ],
     principlesTitle: 'Elveink',
     principles: [
-      { title: 'Adat és bizonyíték először', text: 'Ami nem követhető vissza, nem ellenőrizhető vagy auditálható, az nem kerül a keretrendszerbe.' },
-      { title: 'Beépített átláthatóság', text: 'Ott tesszük láthatóvá a klímahatást, ahová az emberek ténylegesen néznek: a számlán és a blokkon.' },
-      { title: 'Megosztott felelősség', text: 'Minden kibocsátás emberi szükséglethez köthető; a felelősség méltányosan oszlik meg termelők, szolgáltatók, döntéshozók és fogyasztók között.' },
-      { title: 'Fegyelem és következetesség', text: 'A pénzügyi könyvelés szigorával: következetes szabályok, világos határok, egyértelmű eredmények.' },
-      { title: 'Függetlenség és integritás', text: 'Semlegesek és módszerközpontúak maradunk – nem azért dolgozunk, hogy bárki kibocsátása jobbnak tűnjön a valóságosnál.' },
+      {
+        title: 'Adat és bizonyíték először',
+        text: 'Ami nem követhető vissza, nem ellenőrizhető vagy auditálható, az nem kerül a keretrendszerbe.',
+      },
+      {
+        title: 'Beépített átláthatóság',
+        text: 'Ott tesszük láthatóvá a klímahatást, ahová az emberek ténylegesen néznek: a számlán és a blokkon.',
+      },
+      {
+        title: 'Megosztott felelősség',
+        text: 'Minden kibocsátás emberi szükséglethez köthető; a felelősség méltányosan oszlik meg termelők, szolgáltatók, döntéshozók és fogyasztók között.',
+      },
+      {
+        title: 'Fegyelem és következetesség',
+        text: 'A pénzügyi könyvelés szigorával: következetes szabályok, világos határok, egyértelmű eredmények.',
+      },
+      {
+        title: 'Függetlenség és integritás',
+        text: 'Semlegesek és módszerközpontúak maradunk – nem azért dolgozunk, hogy bárki kibocsátása jobbnak tűnjön a valóságosnál.',
+      },
     ],
     work: {
       title: 'Dolgozz velünk',
       p1: 'Korai fázisban vagyunk, és szándékosan alaposan dolgozunk. Ha segítenél igazolni egy fogyasztási oldali, auditálható megközelítést, nagyra értékeljük a véleményedet.',
       p2: 'Különösen várjuk könyvelési és audit-, EU-jogi és szakpolitikai, valamint energiarendszer- és fosszilis energia szakértők jelentkezését – de nem csak az övékét.',
       roles: [
-        { title: 'Pilotpartner', text: 'Teszteld a gyakorlati megvalósíthatóságot valós feltételek között, és formáld velünk a keretrendszert.' },
-        { title: 'Szakértő véleményező', text: 'Teszteld a határokat, az allokációs logikát és az auditálhatósági feltevéseket.' },
-        { title: 'Szakpolitikai / civil párbeszéd', text: 'Gondoljuk végig együtt, hogyan egészítheti ki a fogyasztási oldali visszajelzés a szabályozást.' },
+        {
+          title: 'Pilotpartner',
+          text: 'Teszteld a gyakorlati megvalósíthatóságot valós feltételek között, és formáld velünk a keretrendszert.',
+        },
+        {
+          title: 'Szakértő véleményező',
+          text: 'Teszteld a határokat, az allokációs logikát és az auditálhatósági feltevéseket.',
+        },
+        {
+          title: 'Szakpolitikai / civil párbeszéd',
+          text: 'Gondoljuk végig együtt, hogyan egészítheti ki a fogyasztási oldali visszajelzés a szabályozást.',
+        },
       ],
       contact: 'Írj nekünk',
       insights: 'Kezdd az elemzésekkel',
@@ -209,7 +374,11 @@ export const HU = {
       { name: 'Tormási László', role: 'Infrastruktúra- és adatbázis-tanácsadó' },
       { name: 'Kovács Luca', role: 'Design és kommunikáció' },
     ],
-    touch: { title: 'Lépj kapcsolatba velünk', text: 'Együttműködnél, véleményeznéd az irányunkat, vagy pilotot indítanál? Írj nekünk – megosztjuk a részleteket, és megnézzük, hogyan illeszkedünk.', cta: 'Írj nekünk' },
+    touch: {
+      title: 'Lépj kapcsolatba velünk',
+      text: 'Együttműködnél, véleményeznéd az irányunkat, vagy pilotot indítanál? Írj nekünk – megosztjuk a részleteket, és megnézzük, hogyan illeszkedünk.',
+      cta: 'Írj nekünk',
+    },
   },
   insights: {
     title: 'Elemzések',
