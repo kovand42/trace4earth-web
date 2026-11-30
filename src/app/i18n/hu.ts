@@ -90,7 +90,7 @@ export const HU = {
         },
         {
           k: 'Hiányzó adat',
-          v: 'Ha egy számlán nincs CO₂e-érték – például EU-n kívüli beszállítótól, vagy olyantól, amely nem alkalmazza a szabványt –, a nettó számlaösszeget egy havonta közzétett helyettesítő tényezővel szorozzuk: ez annak a kőolajnak a széntartalmából adódó CO₂, amelyet egy euróért venni lehet. A tényező szándékosan óvatos (a legtöbb valós lábnyomnál magasabb), így megéri a tényleges értéket feltüntetni.',
+          v: 'Ha egy számlán nincs CO₂e-érték – például EU-n kívüli beszállítótól, vagy olyantól, amely nem alkalmazza a szabványt –, a nettó számlaösszeget egy havonta közzétett helyettesítő tényezővel szorozzuk: annyi CO₂, amennyi egy euróért vehető szén elégetéséből keletkezik. A tényező szándékosan óvatos (a legtöbb valós lábnyomnál magasabb), így megéri a tényleges értéket feltüntetni.',
           link: '/co2-substitution-factor',
           linkText: 'Hogyan számoljuk a tényezőt (angolul) →',
         },
@@ -115,6 +115,9 @@ export const HU = {
           text: 'A globális magánfogyasztás és a CO₂-kibocsátás korrelációja r = {rLevel} ({cedFrom}–{cedTo}), de mindkét idősor növekvő trendű. Az éves változások – amelyekből a közös trend kiesik – szintén korrelálnak: r = {rDiff}. Ez alátámasztja, de nem bizonyítja az ok-okozati kapcsolatot.',
           link: '/ced-analysis',
           linkText: 'Elemzés (angolul) →',
+        },
+        {
+          text: 'Az első fázis csak a CO₂-t számolja. Az élelmiszerláncban keletkező fosszilis CO₂ – műtrágyagyártás, gépek, szállítás, feldolgozás – benne van, de az élelmiszerek kibocsátásának nagy része a mezőgazdaságból származó metán és dinitrogén-oxid. Amíg egy későbbi fázisban ezek a gázok be nem kerülnek, az élelmiszerek lábnyoma alulbecsült lesz.',
         },
         {
           text: 'A fogyasztást USD-ben mérjük (Világbank, magánfogyasztás), nem fizikai anyagáramokban.',

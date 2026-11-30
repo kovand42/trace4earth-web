@@ -93,7 +93,7 @@ export const EN = {
         },
         {
           k: 'Missing data',
-          v: 'If an invoice carries no CO₂e value — for example from a supplier outside the EU, or one that does not apply the standard — the net invoice amount is multiplied by a monthly substitution factor: the CO₂ from the carbon content of the crude oil one euro buys. The factor is deliberately conservative (higher than most real footprints), so stating actual values pays off.',
+          v: 'If an invoice carries no CO₂e value — for example from a supplier outside the EU, or one that does not apply the standard — the net invoice amount is multiplied by a monthly substitution factor: the CO₂ from burning the coal one euro buys. The factor is deliberately high (higher than most real footprints), so stating actual values pays off.',
           link: '/co2-substitution-factor',
           linkText: 'How the factor is calculated →',
         },
@@ -118,6 +118,9 @@ export const EN = {
           text: 'Global private consumption and CO₂ emissions correlate at r = {rLevel} ({cedFrom}–{cedTo}), but both series trend upward. Year-to-year changes, which remove the common trend, still correlate at r = {rDiff}. This supports, but does not prove, a causal link.',
           link: '/ced-analysis',
           linkText: 'Analysis →',
+        },
+        {
+          text: 'Phase 1 counts CO₂ only. Fossil CO₂ along the food chain – fertiliser production, machinery, transport, processing – is included, but a large share of food emissions is methane and nitrous oxide from farming. Until these gases are added in a later phase, food footprints will be understated.',
         },
         {
           text: 'Consumption is measured in USD (World Bank private consumption), not physical material flows.',

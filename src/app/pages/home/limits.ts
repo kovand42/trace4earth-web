@@ -1,6 +1,6 @@
 import { Component, computed, inject, signal } from '@angular/core';
 import { RouterLink } from '@angular/router';
-import { fmt } from '../../core/data';
+import { fetchText, fmt } from '../../core/data';
 import { LangService } from '../../core/lang.service';
 import { ConsumptionCorrelation, ModelFit, loadConsumptionCorrelation, loadModelFit } from '../../core/stats';
 import { TPipe } from '../../core/t.pipe';
@@ -22,7 +22,12 @@ interface LimitItem { text: string; link?: string; linkText?: string }
       <h3 id="limits-title">{{ 'home.limits.title' | t }}</h3>
       <ul>
         @for (l of items(); track $index) {
-          <li>{{ l.text }} @if (l.link) { <a [routerLink]="l.link">{{ l.linkText }}</a> }</li>
+          <li>
+            {{ l.text }}
+            @if (l.link) {
+              <a [routerLink]="l.link">{{ l.linkText }}</a>
+            }
+          </li>
         }
       </ul>
     </aside>
@@ -38,9 +43,22 @@ export class HomeLimits {
     const f2 = (v: number) => fmt(v, 2, locale);
     const out: Record<string, string> = {};
     const m = this.fit();
-    if (m) Object.assign(out, { mean: f2(m.ratioMean), min: f2(m.ratioMin), max: f2(m.ratioMax), modelFrom: `${m.from}`, modelTo: `${m.to}` });
+    if (m)
+      Object.assign(out, {
+        mean: f2(m.ratioMean),
+        min: f2(m.ratioMin),
+        max: f2(m.ratioMax),
+        modelFrom: `${m.from}`,
+        modelTo: `${m.to}`,
+      });
     const c = this.corr();
-    if (c) Object.assign(out, { rLevel: f2(c.rLevel), rDiff: f2(c.rDiff), cedFrom: `${c.from}`, cedTo: `${c.to}` });
+    if (c)
+      Object.assign(out, {
+        rLevel: f2(c.rLevel),
+        rDiff: f2(c.rDiff),
+        cedFrom: `${c.from}`,
+        cedTo: `${c.to}`,
+      });
     return out;
   });
 
@@ -53,7 +71,28 @@ export class HomeLimits {
   });
 
   constructor() {
-    loadModelFit().then((m) => this.fit.set(m)).catch(() => { /* placeholders stay "…"; the link leads to /models */ });
-    loadConsumptionCorrelation().then((c) => this.corr.set(c)).catch(() => { /* idem, /ced-analysis */ });
+    // limits.json (< 1 kB) is precomputed by scripts/build-limits.mts from the same functions as below.
+    // If it is missing or invalid, fall back to computing the figures from the CSV files (~1.5 MB).
+    fetchText('assets/data/limits.json')
+      .then((t) => {
+        const j = JSON.parse(t) as { fit: ModelFit; corr: ConsumptionCorrelation };
+        if (!j.fit || !j.corr) throw new Error('limits.json incomplete');
+        this.fit.set(j.fit);
+        this.corr.set(j.corr);
+      })
+      .catch(() => this.compute());
+  }
+
+  private compute(): void {
+    loadModelFit()
+      .then((m) => this.fit.set(m))
+      .catch(() => {
+        /* placeholders stay "…"; the link leads to /models */
+      });
+    loadConsumptionCorrelation()
+      .then((c) => this.corr.set(c))
+      .catch(() => {
+        /* idem, /ced-analysis */
+      });
   }
 }

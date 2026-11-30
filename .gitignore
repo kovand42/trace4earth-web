@@ -22,6 +22,7 @@ yarn-error.log*
 pnpm-debug.log*
 .npm/
 .eslintcache
+/public/assets/data/limits.json
 
 # package-lock.json IS committed (reproducible installs) – but generate it on your own
 # machine with `npm install`; do not reuse a lock file created on another operating system.
