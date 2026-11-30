@@ -206,7 +206,7 @@ export const HU = {
       more: 'Bővebben rólunk →',
       members: [
         { name: 'Mezey Eörs', role: 'Ügyvezető és projektvezető' },
-        { name: 'Wiweka Manuaba', role: 'Számvitel és stratégiai felépítés' },
+        { name: 'Manuaba Wiweka', role: 'Számvitel és stratégiai felépítés' },
         { name: 'Kovács András', role: 'Műszaki koncepció' },
         { name: 'Tormási László', role: 'Infrastruktúra és adatbázis' },
         { name: 'Kovács Luca', role: 'Design és kommunikáció' },
@@ -379,7 +379,7 @@ export const HU = {
     teamTitle: 'A csapat',
     team: [
       { name: 'Mezey Eörs', role: 'Ügyvezető és projektvezető' },
-      { name: 'Wiweka Manuaba', role: 'Számviteli és stratégiai tanácsadó' },
+      { name: 'Manuaba Wiweka', role: 'Számviteli és stratégiai tanácsadó' },
       { name: 'Kovács András', role: 'Műszaki koncepció tanácsadó' },
       { name: 'Tormási László', role: 'Infrastruktúra- és adatbázis-tanácsadó' },
       { name: 'Kovács Luca', role: 'Design és kommunikáció' },
