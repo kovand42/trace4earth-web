@@ -312,3 +312,5 @@ table.methods th, table.methods td { padding: 8px; }
 .funding { margin-top: 32px; padding: 18px 22px; background: #fff; border: 1px solid var(--line); border-left: 4px solid var(--green); border-radius: 8px; }
 .funding h3 { margin: 0 0 6px; }
 .funding p { margin: 0; }
+.invoice-wrap { display: flex; flex-direction: column; gap: 0.75rem; }
+.invoice-note { font-size: 0.85rem; line-height: 1.5; color: var(--muted, #5b6472); margin: 0; }

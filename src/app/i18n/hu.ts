@@ -52,6 +52,8 @@ export const HU = {
       totalCo2: '3,00 kg',
       caption:
         'Soronként egyetlen CO₂e-érték: a beszállítói számlákon kapott mennyiség plusz az eladó saját növekménye. A vevőnek soha nem kell a bányáig visszakövetnie. Szemléltető értékek.',
+      noteTitle: 'Miért nincs összehasonlítás?',
+      note: 'A ma közzétett lábnyomadatok hibája akkora is lehet, mint maga az érték. Példa: a francia Agribalyse adatbázis egy bagettet 0,78 kg CO₂e/kg-mal számol; a saját, nem hivatalos becslésünk egy átlagos, gázzal sütő pékségre kb. 1,0–1,2 kg, az uniós kenyértanulmányok pedig 0,5 és 6,6 kg között szórnak. A számlán alapuló értékek ezeket az átlagokat minden gyártó saját, valós adatával váltanák fel.',
     },
     facts: {
       label: 'A projekt állása',

@@ -55,6 +55,8 @@ export const EN = {
       totalCo2: '3.00 kg',
       caption:
         "One CO₂e total per line, carried from the supplier's invoices plus this seller's own increment. The buyer never traces back to the mine. Values are illustrative.",
+      noteTitle: 'Why no comparison?',
+      note: "Published footprints can currently be off by as much as the value itself. Example: the French Agribalyse database lists a baguette at 0.78 kg CO₂e/kg; our own, unofficial estimate for a typical gas-fired bakery is about 1.0–1.2 kg, and EU studies of national breads range from 0.5 to 6.6 kg. Invoice-based figures would replace such averages with each producer's real data.",
     },
     facts: {
       label: 'Project status',

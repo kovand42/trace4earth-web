@@ -26,36 +26,60 @@ import { HomeLimits } from './limits';
           <h1>{{ 'home.hero.title' | t }}</h1>
           <p class="x-lead">{{ 'home.hero.lead' | t }}</p>
           <div class="ctas">
-            <a class="xbtn solid" routerLink="/home" fragment="method">{{ 'home.hero.ctaMethod' | t }}</a>
+            <a class="xbtn solid" routerLink="/home" fragment="method">{{
+              'home.hero.ctaMethod' | t
+            }}</a>
             <a class="xbtn outline" [href]="mail.reviewer">{{ 'home.hero.ctaReviewer' | t }}</a>
           </div>
           <p class="fine">{{ 'home.hero.note' | t }}</p>
         </div>
 
-        <figure class="invoice" [attr.aria-label]="'home.invoice.label' | t">
-          <div class="inv-head mono"><span>{{ 'home.invoice.head' | t }}</span><span>{{ 'home.invoice.no' | t }}</span></div>
-          <table class="mono">
-            <thead>
-              <tr><th scope="col">{{ 'home.invoice.colItem' | t }}</th><th scope="col" class="num">{{ 'home.invoice.colPrice' | t }}</th><th scope="col" class="num">{{ 'home.invoice.colCo2' | t }}</th></tr>
-            </thead>
-            <tbody>
-              @for (l of lang.list('home.invoice.lines'); track $index) {
-                <tr><td>{{ l.name }}</td><td class="num">{{ l.price }}</td><td class="num co2">{{ l.co2 }}</td></tr>
-              }
-            </tbody>
-            <tfoot>
-              <tr><td>{{ 'home.invoice.total' | t }}</td><td class="num">{{ 'home.invoice.totalPrice' | t }}</td><td class="num co2">{{ 'home.invoice.totalCo2' | t }}</td></tr>
-            </tfoot>
-          </table>
-          <figcaption>{{ 'home.invoice.caption' | t }}</figcaption>
-        </figure>
+        <div class="invoice-wrap">
+          <figure class="invoice" [attr.aria-label]="'home.invoice.label' | t">
+            <div class="inv-head mono">
+              <span>{{ 'home.invoice.head' | t }}</span><span>{{ 'home.invoice.no' | t }}</span>
+            </div>
+            <table class="mono">
+              <thead>
+                <tr>
+                  <th scope="col">{{ 'home.invoice.colItem' | t }}</th>
+                  <th scope="col" class="num">{{ 'home.invoice.colPrice' | t }}</th>
+                  <th scope="col" class="num">{{ 'home.invoice.colCo2' | t }}</th>
+                </tr>
+              </thead>
+              <tbody>
+                @for (l of lang.list('home.invoice.lines'); track $index) {
+                  <tr>
+                    <td>{{ l.name }}</td>
+                    <td class="num">{{ l.price }}</td>
+                    <td class="num co2">{{ l.co2 }}</td>
+                  </tr>
+                }
+              </tbody>
+              <tfoot>
+                <tr>
+                  <td>{{ 'home.invoice.total' | t }}</td>
+                  <td class="num">{{ 'home.invoice.totalPrice' | t }}</td>
+                  <td class="num co2">{{ 'home.invoice.totalCo2' | t }}</td>
+                </tr>
+              </tfoot>
+            </table>
+            <figcaption>{{ 'home.invoice.caption' | t }}</figcaption>
+          </figure>
+          <p class="invoice-note">
+            <strong>{{ 'home.invoice.noteTitle' | t }}</strong> {{ 'home.invoice.note' | t }}
+          </p>
+        </div>
       </div>
     </section>
 
     <section class="facts" [attr.aria-label]="'home.facts.label' | t">
       <dl class="wrap facts-grid">
         @for (f of lang.list('home.facts.items'); track $index) {
-          <div><dt class="kicker">{{ f.k }}</dt><dd>{{ f.v }}</dd></div>
+          <div>
+            <dt class="kicker">{{ f.k }}</dt>
+            <dd>{{ f.v }}</dd>
+          </div>
         }
       </dl>
     </section>
@@ -71,7 +95,9 @@ import { HomeLimits } from './limits';
               <dt>{{ r.k }}</dt>
               <dd>
                 {{ r.v }}
-                @if (r.link) { <a [routerLink]="r.link">{{ r.linkText }}</a> }
+                @if (r.link) {
+                  <a [routerLink]="r.link">{{ r.linkText }}</a>
+                }
               </dd>
             </div>
           }
@@ -80,7 +106,9 @@ import { HomeLimits } from './limits';
         @defer (on viewport) {
           <app-home-limits />
         } @placeholder {
-          <aside class="limits"><h3>{{ 'home.limits.title' | t }}</h3></aside>
+          <aside class="limits">
+            <h3>{{ 'home.limits.title' | t }}</h3>
+          </aside>
         }
       </div>
     </section>
@@ -126,7 +154,13 @@ import { HomeLimits } from './limits';
             <p class="kicker">{{ 'home.work.everyone.tag' | t }}</p>
             <h3>{{ 'home.work.everyone.title' | t }}</h3>
             <p>{{ 'home.work.everyone.text' | t }}</p>
-            <a class="ulink" href="https://www.linkedin.com/company/trace4earth" target="_blank" rel="noopener">{{ 'home.work.everyone.cta' | t }}</a>
+            <a
+              class="ulink"
+              href="https://www.linkedin.com/company/trace4earth"
+              target="_blank"
+              rel="noopener"
+              >{{ 'home.work.everyone.cta' | t }}</a
+            >
           </article>
         </div>
       </div>
@@ -139,7 +173,9 @@ import { HomeLimits } from './limits';
         <div class="papers">
           @for (p of lang.list('home.research.items'); track p.route) {
             <a class="paper" [routerLink]="p.route">
-              <span class="kicker">{{ p.kind }} · {{ minutes(p.route) }} {{ 'home.research.minRead' | t }}</span>
+              <span class="kicker"
+                >{{ p.kind }} · {{ minutes(p.route) }} {{ 'home.research.minRead' | t }}</span
+              >
               <strong>{{ p.title }}</strong>
               <span>{{ p.text }}</span>
             </a>
@@ -155,7 +191,9 @@ import { HomeLimits } from './limits';
         <h2>{{ 'home.team.title' | t }}</h2>
         <ul class="people">
           @for (m of lang.list('home.team.members'); track $index) {
-            <li><strong>{{ m.name }}</strong><span>{{ m.role }}</span></li>
+            <li>
+              <strong>{{ m.name }}</strong><span>{{ m.role }}</span>
+            </li>
           }
         </ul>
         <a class="ulink" routerLink="/about">{{ 'home.team.more' | t }}</a>
