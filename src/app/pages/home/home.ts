@@ -71,6 +71,10 @@ import { HomeLimits } from './limits';
           </p>
         </div>
       </div>
+      <a class="scroll-cue" routerLink="." fragment="method">
+        <span>{{ 'home.scrollCue' | t }}</span>
+        <span class="chev" aria-hidden="true">↓</span>
+      </a>
     </section>
 
     <section class="facts" [attr.aria-label]="'home.facts.label' | t">

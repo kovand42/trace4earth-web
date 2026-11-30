@@ -36,6 +36,7 @@ export const HU = {
       ctaReviewer: 'Legyél szakértő véleményező',
       note: 'Minden cégre érvényes, közös elszámolási szabálynak terveztük, amelyet EU-s szabályozás vezetne be. Mielőtt pilotot indítanánk, könyvelési, szakpolitikai és energiarendszer-szakértőkkel ellenőrizzük.',
     },
+    scrollCue: 'Hogyan működik?',
     invoice: {
       label: 'Szemléltető számla CO₂e oszloppal',
       head: 'Számla · szemléltető',

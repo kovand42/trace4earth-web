@@ -39,6 +39,7 @@ export const EN = {
       ctaReviewer: 'Become an expert reviewer',
       note: 'Designed as a common accounting rule for every company, to be introduced through EU regulation. We are validating it with accounting, policy and energy-system experts before any pilot.',
     },
+    scrollCue: 'How it works',
     invoice: {
       label: 'Illustrative invoice with a CO₂e column',
       head: 'Invoice · illustrative',
