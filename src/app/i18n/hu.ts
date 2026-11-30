@@ -90,7 +90,7 @@ export const HU = {
         },
         {
           k: 'Hiányzó adat',
-          v: 'Ha egy számlán nincs CO₂e-érték – például EU-n kívüli beszállítótól, vagy olyantól, amely nem alkalmazza a szabványt –, a nettó számlaösszeget egy havonta közzétett helyettesítő tényezővel szorozzuk: annyi CO₂, amennyi egy euróért vehető szén elégetéséből keletkezik. A tényező szándékosan óvatos (a legtöbb valós lábnyomnál magasabb), így megéri a tényleges értéket feltüntetni.',
+          v: 'Ha egy számlán nincs CO₂e-érték – például EU-n kívüli beszállítótól, vagy olyantól, amely nem alkalmazza a szabványt –, a nettó számlaösszeget egy havonta közzétett helyettesítő tényezővel szorozzuk: annyi CO₂, amennyi egy euróért vehető szén elégetéséből keletkezik. A tényező szándékosan magas (a legtöbb valós lábnyomnál magasabb), így megéri a tényleges értéket feltüntetni.',
           link: '/co2-substitution-factor',
           linkText: 'Hogyan számoljuk a tényezőt (angolul) →',
         },
