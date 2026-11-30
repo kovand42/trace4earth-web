@@ -2,6 +2,7 @@ import { Component, signal, inject } from '@angular/core';
 import { NavigationEnd, Router, RouterLink, RouterLinkActive, RouterOutlet } from '@angular/router';
 import { LangService } from './core/lang.service';
 import { TPipe } from './core/t.pipe';
+import { ViewportScroller } from '@angular/common';
 
 @Component({
   selector: 'app-root',
@@ -81,6 +82,7 @@ export class App {
   protected readonly open = signal(false);
 
   constructor() {
+    inject(ViewportScroller).setOffset([0, 80]);
     inject(Router).events.subscribe((e) => {
       if (e instanceof NavigationEnd) this.open.set(false);
     });

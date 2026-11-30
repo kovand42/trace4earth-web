@@ -78,7 +78,7 @@ export const HU = {
         },
         {
           k: 'Vállalati egyenleg',
-          v: 'Mindig nullára fut ki. Minden kapott vagy okozott CO₂ továbbadódik a termékekkel és szolgáltatásokkal; lábnyoma csak a magánfogyasztásnak van.',
+          v: 'Könyvelési szabályként nullára fut ki: minden kapott vagy okozott CO₂ továbbmegy a termékekkel és szolgáltatásokkal, így semmi nem vész el, és semmi nem számolódik kétszer. Ez nem mentesíti a cégeket a felelősség alól. Láthatóvá teszi, hol halmozódik a CO₂ a láncban, így minden cég csökkentheti a saját növekményét, és választhat kisebb kibocsátású beszállítót.',
         },
         {
           k: 'Kizárások',

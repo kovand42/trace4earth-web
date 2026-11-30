@@ -81,7 +81,7 @@ export const EN = {
         },
         {
           k: 'Company balance',
-          v: 'Always returns to zero. All CO₂ received or caused is handed on with products and services; only private consumption holds a footprint.',
+          v: 'Returns to zero, as an accounting rule: every tonne received or caused is passed on with products and services, so nothing is lost and nothing is counted twice. This does not release companies from responsibility. It shows where in the chain CO₂ accumulates, so each company can cut its own increment and choose lower-carbon suppliers.',
         },
         {
           k: 'Exclusions',
