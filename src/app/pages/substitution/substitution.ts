@@ -41,7 +41,7 @@ const monthName = (ym: string) =>
   template: `
     <app-article route="/co2-substitution-factor">
       <p class="lead">
-        The Trace4Earth Foundation determines the CO₂ substitution factor monthly. It is used to
+        The Trace4Earth determines the CO₂ substitution factor monthly. It is used to
         attribute a CO₂ equivalent to an invoice that does not state one: the net amount of the
         invoice (excluding taxes), expressed in euro, is multiplied by the factor. The factor is the
         Trace4Earth proposal for the International CO₂ Accounting Standard, and it may be applied
