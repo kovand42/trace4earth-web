@@ -310,6 +310,10 @@ export const EN = {
         text: 'We protect our neutrality so that the framework cannot be bent to serve individual agendas or greenwashing.',
       },
     ],
+    funding: {
+      title: 'Funding',
+      text: 'Trace4Earth is funded entirely by its five team members, from their own time and money. We have received no grants, investment or payment from any company, industry association or government body. Our running costs – company registration, accounting, domain, hosting and analytics – are paid by the founders. If this changes, we will say so here.',
+    },
     principlesTitle: 'Principles',
     principles: [
       {

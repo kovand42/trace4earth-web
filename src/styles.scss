@@ -308,3 +308,7 @@ table.methods th, table.methods td { padding: 8px; }
 .logo-mark { width: 66px; height: 42px; flex: none; background-color: var(--navy);
   -webkit-mask: url('/assets/images/t4e_new_logo_white.png') center / contain no-repeat;
   mask: url('/assets/images/t4e_new_logo_white.png') center / contain no-repeat; }
+/* funding statement (About) */
+.funding { margin-top: 32px; padding: 18px 22px; background: #fff; border: 1px solid var(--line); border-left: 4px solid var(--green); border-radius: 8px; }
+.funding h3 { margin: 0 0 6px; }
+.funding p { margin: 0; }

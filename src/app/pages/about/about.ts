@@ -3,20 +3,6 @@ import { RouterLink } from '@angular/router';
 import { LangService } from '../../core/lang.service';
 import { TPipe } from '../../core/t.pipe';
 
-interface Item {
-  title: string;
-  text: string;
-}
-interface Get {
-  tag: string;
-  title: string;
-  points: string[];
-}
-interface Member {
-  name: string;
-  role: string;
-}
-
 @Component({
   selector: 'app-about',
   imports: [RouterLink, TPipe],
@@ -143,6 +129,10 @@ interface Member {
             }
           </dl>
         </div>
+      </div>
+      <div id="funding" class="wrap narrow funding">
+        <h3>{{ 'about.funding.title' | t }}</h3>
+        <p>{{ 'about.funding.text' | t }}</p>
       </div>
     </section>
 

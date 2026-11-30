@@ -322,6 +322,10 @@ export const HU = {
         text: 'Megőrizzük semlegességünket, hogy a keretrendszer ne hajolhasson egyéni érdekek vagy zöldre festés felé.',
       },
     ],
+    funding: {
+      title: 'Finanszírozás',
+      text: 'A Trace4Earth-öt kizárólag az öt csapattag finanszírozza, saját idejéből és pénzéből. Semmilyen támogatást, befektetést vagy megbízást nem kaptunk cégtől, iparági szövetségtől vagy állami szervtől. A működési költségeket – cégbejegyzés, könyvelés, domain, tárhely, statisztika – az alapítók fizetik. Ha ez változik, itt jelezzük.',
+    },
     principlesTitle: 'Elveink',
     principles: [
       {
