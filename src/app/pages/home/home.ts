@@ -21,24 +21,21 @@ import { HomeLimits } from './limits';
   template: `
     <section class="x-hero">
       <div class="wrap">
-        <div class="x-mission">
-          <p class="x-mission-kicker">{{ 'home.mission.kicker' | t }}</p>
-          <p class="x-mission-title">{{ 'home.mission.title' | t }}</p>
-          <p class="x-mission-body">{{ 'home.mission.body' | t }}</p>
-          <ol class="x-mission-steps">
-            @for (s of lang.list('home.mission.steps'); track $index) {
+        <h1 class="x-mission">{{ 'home.mission' | t }}</h1>
+      </div>
+      <div class="wrap x-hero-grid">
+        <div>
+          <p class="kicker">{{ 'home.hero.kicker' | t }}</p>
+          <h2 class="x-hero-title">{{ 'home.hero.title' | t }}</h2>
+
+          <ol class="x-steps">
+            @for (s of lang.list('home.steps'); track $index) {
               <li>
                 <strong>{{ s.k }}</strong>
                 <span>{{ s.v }}</span>
               </li>
             }
           </ol>
-        </div>
-      </div>
-      <div class="wrap x-hero-grid">
-        <div>
-          <p class="kicker">{{ 'home.hero.kicker' | t }}</p>
-          <h1>{{ 'home.hero.title' | t }}</h1>
           <p class="x-lead">{{ 'home.hero.lead' | t }}</p>
           <div class="ctas">
             <a class="xbtn solid" routerLink="/home" fragment="method">{{

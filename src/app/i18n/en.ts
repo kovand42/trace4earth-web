@@ -31,19 +31,13 @@ export const EN = {
     readMore: 'Read more',
   },
   home: {
-    mission: {
-      kicker: 'Why Trace4Earth exists',
-      title: 'So that every invoice carries a real CO₂ value.',
-      body: 'Trace4Earth was founded so that accurate, verifiable information exists that assigns a real CO₂ value (later CO₂-equivalent) to every transaction and invoice — making the emissions behind every product and service transparent.',
-      steps: [
-        { k: 'Data', v: 'A real CO₂ value on every invoice, from extraction to the shop receipt.' },
-        {
-          k: 'Responsibility',
-          v: 'Cutting emissions becomes the job of the supply chain: those who extract, produce, transport and sell.',
-        },
-        { k: 'Accountability', v: 'Consumers hold them to it, with decisions based on real data.' },
-      ],
-    },
+    mission:
+      'Trace4Earth is an independent initiative founded to make the emissions behind products and services transparent — using an accounting standard that assigns a CO₂ value, later CO₂e, to every business transaction.',
+    steps: [
+      { k: 'Data', v: 'A real CO₂ value on every invoice, from extraction to receipt.' },
+      { k: 'Responsibility', v: 'Cutting emissions is the job of the supply chain.' },
+      { k: 'Accountability', v: 'Consumers hold it to account with decisions based on real data.' },
+    ],
     hero: {
       kicker: 'Consumption-side CO₂ accounting · draft proposal',
       title: 'CO₂ that travels with the invoice',
