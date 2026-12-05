@@ -3,7 +3,6 @@ import { RouterLink } from '@angular/router';
 import { fetchText, fmt } from '../../core/data';
 import { LangService } from '../../core/lang.service';
 import { ConsumptionCorrelation, ModelFit, loadConsumptionCorrelation, loadModelFit } from '../../core/stats';
-import { TPipe } from '../../core/t.pipe';
 
 interface LimitItem { text: string; link?: string; linkText?: string }
 
@@ -16,21 +15,18 @@ interface LimitItem { text: string; link?: string; linkText?: string }
  */
 @Component({
   selector: 'app-home-limits',
-  imports: [RouterLink, TPipe],
+  imports: [RouterLink],
   template: `
-    <aside class="limits" aria-labelledby="limits-title">
-      <h3 id="limits-title">{{ 'home.limits.title' | t }}</h3>
-      <ul>
-        @for (l of items(); track $index) {
-          <li>
-            {{ l.text }}
-            @if (l.link) {
-              <a [routerLink]="l.link">{{ l.linkText }}</a>
-            }
-          </li>
-        }
-      </ul>
-    </aside>
+    <ul>
+      @for (l of items(); track $index) {
+        <li>
+          {{ l.text }}
+          @if (l.link) {
+            <a [routerLink]="l.link">{{ l.linkText }}</a>
+          }
+        </li>
+      }
+    </ul>
   `,
 })
 export class HomeLimits {

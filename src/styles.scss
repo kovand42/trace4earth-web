@@ -449,3 +449,54 @@ table.methods th, table.methods td { padding: 8px; }
     line-height: 1.4;
   }
 }
+// ── Ismert korlátok: lenyitható blokk ─────────────────────────────
+// ── Ismert korlátok: lenyitható blokk ─────────────────────────────
+details.limits {
+  > summary {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    cursor: pointer;
+    list-style: none;
+
+    &::-webkit-details-marker { display: none; }
+    &:focus-visible { outline: 3px solid #f5a623; outline-offset: 4px; border-radius: 6px; }
+
+    h3 { margin: 0; }
+  }
+
+  .limits-hint {
+    font-size: .92rem;
+    font-weight: 600;
+    color: var(--navy);
+    text-decoration: underline;
+    white-space: nowrap;
+
+    &::after {
+      content: '→';
+      display: inline-block;
+      margin-left: 5px;
+      text-decoration: none;
+      transition: transform .2s;
+    }
+  }
+
+  > summary:hover .limits-hint { color: var(--blue); }
+
+  .when-open { display: none; }
+
+  ul a {
+    color: var(--navy);
+    font-weight: 600;
+    white-space: nowrap;
+    &:hover { color: var(--blue); }
+  }
+
+  &[open] {
+    > summary { margin-bottom: 12px; }
+    .when-closed { display: none; }
+    .when-open { display: inline; }
+    .limits-hint::after { transform: rotate(-90deg); }
+  }
+}

@@ -112,6 +112,8 @@ export const HU = {
         },
       ],
     },
+    limitsShow: 'Kattints a megnyitáshoz',
+    limitsHide: 'Bezárás',
     limits: {
       title: 'Ismert korlátok',
       // A {helyőrzőket} a pages/home/limits.ts tölti ki, ugyanazzal a kóddal, mint a hivatkozott cikkek.

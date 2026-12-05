@@ -115,6 +115,8 @@ export const EN = {
         },
       ],
     },
+    limitsShow: 'Click to show',
+    limitsHide: 'Hide',
     limits: {
       title: 'Known limitations',
       // {placeholders} are filled in by pages/home/limits.ts from the same code as the linked articles.

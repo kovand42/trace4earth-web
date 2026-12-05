@@ -118,14 +118,22 @@ import { HomeLimits } from './limits';
             </div>
           }
         </dl>
-        <!-- Figures are computed from the article data; the files load only when this box nears the viewport. -->
-        @defer (on viewport) {
-          <app-home-limits />
-        } @placeholder {
-          <aside class="limits">
+        <!-- Figures are computed from the article data; the files load only when the box is opened. -->
+        <details class="limits">
+          <summary>
             <h3>{{ 'home.limits.title' | t }}</h3>
-          </aside>
-        }
+            <span class="limits-hint">
+              <span class="when-closed">{{ 'home.limitsShow' | t }}</span>
+              <span class="when-open">{{ 'home.limitsHide' | t }}</span>
+            </span>
+          </summary>
+
+          @defer (on viewport) {
+            <app-home-limits />
+          } @placeholder {
+            <p class="small muted">…</p>
+          }
+        </details>
       </div>
     </section>
 
