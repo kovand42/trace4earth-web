@@ -28,6 +28,22 @@ export const HU = {
     readMore: 'Tovább',
   },
   home: {
+    mission: {
+      kicker: 'Miért jött létre a Trace4Earth?',
+      title: 'Hogy minden számlán ott legyen a valós CO₂-érték.',
+      body: 'A Trace4Earth azért alakult, hogy létezzen az a pontos, ellenőrizhető információ, amely minden tranzakcióhoz és számlához valós CO₂-értéket (később CO₂-egyenértéket) rendel. Így átláthatóvá válik, mekkora kibocsátás tartozik egy termékhez vagy szolgáltatáshoz.',
+      steps: [
+        { k: 'Adat', v: 'Valós CO₂-érték minden számlán, a kitermeléstől a vásárlói blokkig.' },
+        {
+          k: 'Felelősség',
+          v: 'A kibocsátás csökkentése az ellátási lánc szereplőinek feladata: azoké, akik kitermelnek, gyártanak, szállítanak és értékesítenek.',
+        },
+        {
+          k: 'Számonkérés',
+          v: 'A fogyasztók valós adatokra épülő döntéseikkel kérhetik számon a csökkentést.',
+        },
+      ],
+    },
     hero: {
       kicker: 'Fogyasztási oldali CO₂-elszámolás · javaslattervezet',
       title: 'CO₂, amely a számlával együtt halad',

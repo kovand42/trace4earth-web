@@ -353,3 +353,92 @@ table.methods th, table.methods td { padding: 8px; }
 @media (prefers-reduced-motion: reduce) {
   .scroll-cue .chev { animation: none; }
 }
+// ── Főoldal: küldetés-blokk a hero tetején ─────────────────────────
+.x-mission {
+  $mint: #9fd3b0;
+
+  margin-bottom: 48px;
+  padding: 40px 44px;
+  border-radius: var(--radius);
+  background: linear-gradient(135deg, var(--navy) 0%, #1b4a3a 100%);
+  color: #fff;
+  box-shadow: var(--shadow);
+
+  &-kicker {
+    margin: 0 0 12px;
+    font-family: var(--mono);
+    font-size: .8rem;
+    letter-spacing: .12em;
+    text-transform: uppercase;
+    color: $mint;
+  }
+
+  &-title {
+    margin: 0 0 14px;
+    max-width: 30ch;
+    font-size: clamp(1.7rem, 3.2vw, 2.5rem);
+    font-weight: 700;
+    line-height: 1.15;
+  }
+
+  &-body {
+    margin: 0 0 28px;
+    max-width: 70ch;
+    font-size: 1.08rem;
+    line-height: 1.55;
+    color: rgba(255, 255, 255, .88);
+  }
+
+  &-steps {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 32px;
+    counter-reset: step;
+
+    li {
+      position: relative;
+      padding-top: 14px;
+      border-top: 2px solid rgba($mint, .55);
+      counter-increment: step;
+
+      &:not(:last-child)::after {
+        content: '→';
+        position: absolute;
+        right: -24px;
+        top: 10px;
+        color: $mint;
+        font-size: 1.1rem;
+      }
+    }
+
+    strong {
+      display: block;
+      margin-bottom: 4px;
+      font-size: 1.05rem;
+
+      &::before {
+        content: counter(step) '. ';
+        color: $mint;
+      }
+    }
+
+    span {
+      color: rgba(255, 255, 255, .82);
+      line-height: 1.5;
+    }
+  }
+
+  @media (max-width: 760px) {
+    padding: 28px 22px;
+
+    &-steps {
+      grid-template-columns: 1fr;
+      gap: 18px;
+
+      li:not(:last-child)::after { content: none; }
+    }
+  }
+}
